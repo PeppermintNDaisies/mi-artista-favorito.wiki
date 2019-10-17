@@ -10,3 +10,8 @@ Vamos a desarrollar un documento HTML que contenga información acerca de nuestr
 - Un enlace a su web oficial
 - Imágenes
 - El reproductor de Spotify con la canción que más te guste.
+
+### Tener en cuenta que al maquetar debemos utilizar:
+- Etiquetas de estructura
+- Etiquetas semánticas
+- Etiquetas funcionales
