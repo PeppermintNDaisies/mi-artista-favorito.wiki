@@ -1,6 +1,6 @@
 # Mi Artista Favorito
 
-Vamos a desarrollar un documento HTML que contenga información acerca de nuestro artista musical favorito.
+### 1 Vamos a desarrollar un documento HTML que contenga información acerca de nuestro artista musical favorito.
 
 - Nombre del artista
 - Integrantes (si corresponde)
@@ -11,7 +11,10 @@ Vamos a desarrollar un documento HTML que contenga información acerca de nuestr
 - Imágenes
 - El reproductor de Spotify con la canción que más te guste.
 
-### Tener en cuenta que al maquetar debemos utilizar:
+### 2 Tener en cuenta que al maquetar debemos utilizar:
 - Etiquetas de estructura
 - Etiquetas semánticas
 - Etiquetas funcionales
+
+### 3 Validar si nuestro código es correcto
+https://validator.w3.org/
