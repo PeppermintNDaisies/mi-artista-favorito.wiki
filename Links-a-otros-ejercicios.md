@@ -1,0 +1,12 @@
+## Links a los repos de sus compañeros 😸
+- [Ferney Moreno](https://github.com/Ferney22moreno/artista-favoritos)
+- [Daniel Sierra](https://github.com/SierraDaniel/MyFavorite_Artist)
+- [Manuel Gómez](https://github.com/xManuelGMx/Mi-artista-favorito)
+- [John Ferrucho](https://github.com/jfferruchog/Ejercicio-16-oct-2019)
+- [Juan Caro](https://github.com/jpcarosuarez/Bob-Marley)
+- [Helberth Caro](https://github.com/helberthCO/acamica-session3)
+- [David Mejia]()
+- [Camilo Hernandez](https://github.com/camilohc/favorite-artist)
+- [Jessid Alberto](https://github.com/JessEscobar/Mi-artista)
+- [Santiago Bejarano](https://github.com/San7iag0/Iron-maiden-)
+- [Sebastian Vargas](https://github.com/juanchovau/ejercicios)
