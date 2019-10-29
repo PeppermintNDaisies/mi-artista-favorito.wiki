@@ -44,6 +44,21 @@ https://validator.w3.org/
 - Enmarcar las imágenes.
 - Poner a prueba toda su creatividad con lo que vimos hasta ahora
 
+# Menu
+
+### 1. Maquetar un menú de opciones.
+Declarar el menú en el encabezado de la página.
+Recordá qué etiqueta semántica HTML nos sirve para contener un menú y cuál para el encabezado.
+Enlazá cada opción de menú con cada sección del documento a través del uso de IDs.
+Los menúes suelen maquetarse con listas desordenadas. Investigá cómo implementarlo de esta manera.
+
+### 2. Estilear el menú.
+El encabezado tiene que verse en la parte superior de la página pero visualizarse aunque el usuario scrollee.
+El menú debe posicionarse dentro del encabezado en una posición determinada.
+Las opciones del menú se desplegarán de forma horizontal.
+
+### 3. Botón para volver al inicio.
+Agregá un botón flotante que debe visualizarse siempre debajo a la derecha, que contendrá un link para volver al inicio de la página.
 
 
 
