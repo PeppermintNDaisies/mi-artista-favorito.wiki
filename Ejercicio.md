@@ -1,5 +1,6 @@
 # Mi Artista Favorito
 
+# Parte 1. Construcción  básica 
 ### 1 Vamos a desarrollar un documento HTML que contenga información acerca de nuestro artista musical favorito.
 
 - Nombre del artista 
@@ -29,7 +30,7 @@
 https://validator.w3.org/
 
 
-# PARTE 2 Css
+# PARTE 2. Estilos con Css
 
 ## 2. Utilizamos un archivo CSS
 - Creamos una nueva hoja de estilos.
@@ -44,7 +45,7 @@ https://validator.w3.org/
 - Enmarcar las imágenes.
 - Poner a prueba toda su creatividad con lo que vimos hasta ahora
 
-# Menu
+# Parte 3. Menu
 
 ### 1. Maquetar un menú de opciones.
 Declarar el menú en el encabezado de la página.
