@@ -47,6 +47,11 @@ https://validator.w3.org/
 
 # Parte 3. Menu
 
+#### TIPS: 
+- Recordar las etiquetas <header> y <nav> si no las recuerdan.
+- Investiguen cómo usar listas desordenadas para usar en menúes.
+
+
 ### 1. Maquetar un menú de opciones.
 Declarar el menú en el encabezado de la página.
 Recordá qué etiqueta semántica HTML nos sirve para contener un menú y cuál para el encabezado.
